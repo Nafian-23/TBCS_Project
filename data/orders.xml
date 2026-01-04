@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><orders>
+    <order>
+        <id>ORD1767468226293</id>
+        <customerId>45</customerId>
+        <status>DELIVERING</status>
+        <queueNumber>1</queueNumber>
+        <isPriority>false</isPriority>
+        <totalAmount>0.0</totalAmount>
+    </order>
+    <order>
+        <id>ORD1767541215872</id>
+        <customerId>56</customerId>
+        <status>DELIVERING</status>
+        <queueNumber>2</queueNumber>
+        <isPriority>false</isPriority>
+        <totalAmount>0.0</totalAmount>
+    </order>
+</orders>

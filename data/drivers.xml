@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<drivers>
+    <driver>
+        <id>DRV001</id>
+        <name>Mohammad Ali</name>
+        <license>DHA-123456</license>
+        <vehicle>Car</vehicle>
+    </driver>
+    <driver>
+        <id>DRV002</id>
+        <name>Abdul Rahman</name>
+        <license>DHA-789012</license>
+        <vehicle>Bike</vehicle>
+    </driver>
+</drivers>

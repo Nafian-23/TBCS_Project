@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<customers>
+    <customer>
+        <id>CUST001</id>
+        <name>John Doe</name>
+        <registered>true</registered>
+        <ordersThisMonth>5</ordersThisMonth>
+    </customer>
+    <customer>
+        <id>CUST002</id>
+        <name>Jane Smith</name>
+        <registered>false</registered>
+        <ordersThisMonth>0</ordersThisMonth>
+    </customer>
+    <customer>
+        <id>45</id>
+        <name>Guest_45</name>
+        <registered>false</registered>
+        <ordersThisMonth>1</ordersThisMonth>
+    </customer>
+    <customer>
+        <id>56</id>
+        <name>Guest_56</name>
+        <registered>false</registered>
+        <ordersThisMonth>1</ordersThisMonth>
+    </customer>
+</customers>
