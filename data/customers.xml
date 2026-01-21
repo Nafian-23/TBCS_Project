@@ -2,7 +2,7 @@
 <customers>
     <customer>
         <id>CUST001</id>
-        <name>John Doe</name>
+        <name>John voe</name>
         <registered>true</registered>
         <ordersThisMonth>5</ordersThisMonth>
     </customer>
